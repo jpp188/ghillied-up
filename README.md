@@ -11,6 +11,4 @@ A sniper game in ghillie suits, in testing. The launcher installs the game and k
 
 When a new version is out, the launcher downloads only what changed. You don't have to come back here for it.
 
-If the launcher says that no version is out yet, there is nothing to install so far. Leave it open or try again later.
-
 To remove everything, click **Uninstall** in the launcher's settings first, and then remove "Ghillied Up Launcher" in the Windows settings under Apps.
