@@ -9,6 +9,6 @@ A sniper game in ghillie suits, in testing. The launcher installs the game and k
 3. In the launcher, click **Install** and choose where the game should go.
 4. Start Steam and sign in, then click **Play**.
 
-When a new version is out, the launcher downloads only what changed. You don't have to come back here for it.
+When a new version is out, **Update** takes the place of **Play** in the launcher. Click it to download only what changed. You don't have to come back here for it. Everyone needs the same version to play together.
 
 To remove everything, click **Uninstall** in the launcher's settings first, and then remove "Ghillied Up Launcher" in the Windows settings under Apps.
